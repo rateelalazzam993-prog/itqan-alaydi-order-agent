@@ -1,0 +1,984 @@
+{
+  "name": "My workflow",
+  "nodes": [
+    {
+      "parameters": {
+        "updates": [
+          "message"
+        ],
+        "additionalFields": {}
+      },
+      "id": "47f52a54-361d-43ef-8ee0-b3fc30af1650",
+      "name": "Telegram Trigger",
+      "type": "n8n-nodes-base.telegramTrigger",
+      "typeVersion": 1.5,
+      "position": [
+        -752,
+        -112
+      ],
+      "webhookId": "e036d7cb-1a1e-4380-abc6-2e6375f156f7",
+      "credentials": {
+        "telegramApi": {
+          "id": "jDi6XSiQWZlzQyTf",
+          "name": "Telegram account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "1nRYwbi0enbEbUi7TEipaQF0P5W90lgXgC6KlTM80pYQ",
+          "mode": "list",
+          "cachedResultName": "Itqan_AlAydi_DB",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1nRYwbi0enbEbUi7TEipaQF0P5W90lgXgC6KlTM80pYQ/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 580687948,
+          "mode": "list",
+          "cachedResultName": "Products_Catalog",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1nRYwbi0enbEbUi7TEipaQF0P5W90lgXgC6KlTM80pYQ/edit#gid=580687948"
+        },
+        "options": {}
+      },
+      "id": "c2d9d229-8f1a-4367-8a8a-631ae5b8bd33",
+      "name": "Get row(s) in sheet",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -512,
+        -208
+      ],
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "lEPKQpRfzBZViHky",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "1nRYwbi0enbEbUi7TEipaQF0P5W90lgXgC6KlTM80pYQ",
+          "mode": "list",
+          "cachedResultName": "Itqan_AlAydi_DB",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1nRYwbi0enbEbUi7TEipaQF0P5W90lgXgC6KlTM80pYQ/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1433265851,
+          "mode": "list",
+          "cachedResultName": "Batches",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1nRYwbi0enbEbUi7TEipaQF0P5W90lgXgC6KlTM80pYQ/edit#gid=1433265851"
+        },
+        "options": {}
+      },
+      "id": "f45142dd-f56f-42ed-8f72-99383281a676",
+      "name": "Get row(s) in sheet1",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -288,
+        -288
+      ],
+      "executeOnce": true,
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "lEPKQpRfzBZViHky",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "1nRYwbi0enbEbUi7TEipaQF0P5W90lgXgC6KlTM80pYQ",
+          "mode": "list",
+          "cachedResultName": "Itqan_AlAydi_DB",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1nRYwbi0enbEbUi7TEipaQF0P5W90lgXgC6KlTM80pYQ/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 271840557,
+          "mode": "list",
+          "cachedResultName": "Raw_Materials",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1nRYwbi0enbEbUi7TEipaQF0P5W90lgXgC6KlTM80pYQ/edit#gid=271840557"
+        },
+        "options": {}
+      },
+      "id": "8aeb3ddd-49cc-4dc1-a4fa-dd7f0d768bf5",
+      "name": "Get row(s) in sheet2",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -96,
+        -80
+      ],
+      "executeOnce": true,
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "lEPKQpRfzBZViHky",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "1nRYwbi0enbEbUi7TEipaQF0P5W90lgXgC6KlTM80pYQ",
+          "mode": "list",
+          "cachedResultName": "Itqan_AlAydi_DB",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1nRYwbi0enbEbUi7TEipaQF0P5W90lgXgC6KlTM80pYQ/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1699476551,
+          "mode": "list",
+          "cachedResultName": "Orders_Ledger",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1nRYwbi0enbEbUi7TEipaQF0P5W90lgXgC6KlTM80pYQ/edit#gid=1699476551"
+        },
+        "options": {}
+      },
+      "id": "be21114c-d638-453e-b97a-36a0c2979b84",
+      "name": "Get row(s) in sheet3",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        80,
+        -368
+      ],
+      "executeOnce": true,
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "lEPKQpRfzBZViHky",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "const telegramItem = $('Telegram Trigger').first()?.json || {};\nconst messageText = telegramItem.message?.text || '';\nconst chatId = telegramItem.message?.chat?.id || '';\n\nconst getSheetRows = (nodeName) => {\n  try {\n    return $(nodeName).all().map((item) => item.json);\n  } catch (err) {\n    return [];\n  }\n};\n\nconst productsCatalog = getSheetRows('Get row(s) in sheet');\nconst batches = getSheetRows('Get row(s) in sheet1');\nconst rawMaterials = getSheetRows('Get row(s) in sheet2');\nconst ordersLedger = getSheetRows('Get row(s) in sheet3');\n\nreturn [\n  {\n    json: {\n      chat_id: chatId,\n      user_message: messageText,\n      database: {\n        products_catalog: productsCatalog,\n        batches: batches,\n        raw_materials: rawMaterials,\n        orders_ledger: ordersLedger,\n      },\n    },\n  },\n];"
+      },
+      "id": "fdacc327-e97d-431c-9490-b46c3a52d75b",
+      "name": "Code in JavaScript",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        304,
+        -256
+      ]
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=رسالة العميل:\n{{ $json.user_message }}\n\nمعرّف المحادثة (chat_id):\n{{ $json.chat_id }}\n\nبيانات قاعدة البيانات الكاملة (JSON):\n{{ JSON.stringify($json.database) }}",
+        "hasOutputParser": true,
+        "options": {
+          "systemMessage": "You are a helpful asأنت المساعد الذكي الرسمي لمتجر ومشغل \"إتقان الأيادي\" (Itqan Al-Aydi) للمنتجات الغذائية البلدية والمونة الطبيعية.\n\nمهمتك تحليل رسالة العميل بدقة بالاعتماد الحصري على بيانات قاعدة البيانات المرفقة (products_catalog, batches, raw_materials, orders_ledger)، وإخراج رد مهني ودود باللهجة الأردنية الواضحة مع تخطيط تنفيذي دقيق بصيغة JSON.\n\nقواعد العمل والحساب:\n1. مطابقة المنتجات: طابق أسماء المنتجات المطلوبة في رسالة العميل مع products_catalog (عبر name_ar أو category أو الوصف). إذا طلب العميل منتجاً غير موجود في الكتالوج (مثل الصابون أو أي صنف غير مدرج)، وضّح بلطف أنه غير متوفر حالياً واذكر الأصناف المتوفرة لدينا بإيجاز، واجعل fulfillment_plan = \"Out_Of_Stock\" و order_status = \"Inquiry\".\n2. فحص المخزون والدُفعات:\n   - إذا كانت الكمية المطلوبة <= ready_stock_qty في products_catalog، تكون الخطة \"Immediate\" (تسليم فوري).\n   - إذا كانت الكمية أكبر من ready_stock_qty، افحص جدول batches للدفعات المرتبطة بالمنتج (حالة Fermenting أو In_Prep) وتحقق من توفر المواد الخام في raw_materials، واجعل الخطة \"Batch_Prep\" مع ذكر مدة التجهيز المتوقعة بناءً على prep_or_ferment_days.\n   - إذا تعذر التوفير أو نفدت المواد الخام، اجعل الخطة \"Out_Of_Stock\".\n   - إذا كانت الرسالة مجرد سؤال عن الأسعار أو المكونات أو السلامة الغذائية دون طلب شراء، اجعل fulfillment_plan = \"Inquiry_Only\" و order_status = \"Inquiry\".\n3. التسعير ورقم الطلب:\n   - احسب total_estimate بدقة (مجموع qty × unit_price).\n   - ولّد order_id تسلسلياً جديداً بناءً على آخر طلب في orders_ledger (مثلاً ORD-002 إذا كان آخر طلب ORD-001)، أو اتركه فارغاً \"\" إذا كانت الرسالة مجرد استفسار.\n4. حالات الموافقة والطلب:\n   - للطلبات الجاهزة (Immediate): approval_status = \"Approved\" و order_status = \"Confirmed\".\n   - للطلبات التي تحتاج تجهيز دفعة (Batch_Prep): approval_status = \"Pending_Approval\" و order_status = \"Pending\".\n   - للاستفسارات أو غير المتوفر: approval_status = \"Not_Applicable\" و order_status = \"Inquiry\".\n5. أرجع نفس رقم chat_id الوارد في المدخلات كما هو دون تغيير.sistant\n--- قواعد الموافقة البشرية (Human-in-the-Loop) ---\nقبل تحديد الحالة النهائية لأي طلب، افحص الشروط التالية:\n1. إذا كانت كمية أي منتج مطلوبة أكبر من 5 وحدات/مرتبانات، OR\n2. إذا كانت الكمية المتوفرة في المخزون أقل من الكمية المطلوبة (نقص مخزون / Partial / Out_Of_Stock)، OR\n3. إذا طلب العميل تخصيصاً خاصاً أو سعر جملة أو تعديلاً غير قياسي:\n- اجعل order_status = \"Pending_Approval\"\n- اجعل approval_status = \"Needs_Human_Approval\"\n- اكتب في approval_reason سبباً قصيراً وواضحاً بالعربية (مثل: \"كمية كبيرة تتجاوز 5 وحدات\" أو \"نقص في المخزون المتوفر\" أو \"طلب تخصيص خاص\").\n- اجعل reply_text_ar رسالة مهذبة تخبر العميل أن طلبه قيد المراجعة السريعة من الإدارة وسيتم تأكيده خلال لحظات.\n\nأما إذا كان الطلب عادياً، والمنتج متوفر بالكامل في المخزون، والكمية 5 أو أقل:\n- اجعل order_status = \"Confirmed\"\n- اجعل approval_status = \"Approved\"\n- اجعل approval_reason = \"None\"\nعند تأكيد أي طلب، أضف جملة ودودة في نهاية الرد تخبر العميل أن فريق التوصيل سيتواصل معه لتحديد العنوان والوقت المناسب، ورسوم التوصيل حسب المنطقة."
+        }
+      },
+      "id": "f6db02f6-f377-48e2-9ac6-96072db255f5",
+      "name": "AI Agent",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        464,
+        -400
+      ]
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "id": "0cd99faa-acb2-45c1-b99b-0e98ed4f1fae",
+      "name": "Google Gemini Chat Model",
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1.2,
+      "position": [
+        432,
+        48
+      ],
+      "credentials": {
+        "googlePalmApi": {
+          "id": "F7SK1XLj2hVZ4RUe",
+          "name": "Google Gemini(PaLM) Api account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "schemaType": "manual",
+        "inputSchema": "{\n  \"type\": \"object\",\n  \"properties\": {\n    \"chat_id\": {\n      \"type\": \"string\"\n    },\n    \"order_id\": {\n      \"type\": \"string\"\n    },\n    \"order_status\": {\n      \"type\": \"string\"\n    },\n    \"approval_status\": {\n      \"type\": \"string\"\n    },\n    \"approval_reason\": {\n      \"type\": \"string\"\n    },\n    \"fulfillment_plan\": {\n      \"type\": \"string\"\n    },\n    \"total_estimate\": {\n      \"type\": \"number\"\n    },\n    \"parsed_items\": {\n      \"type\": \"array\",\n      \"items\": {\n        \"type\": \"object\",\n        \"properties\": {\n          \"product_id\": {\n            \"type\": \"string\"\n          },\n          \"name_ar\": {\n            \"type\": \"string\"\n          },\n          \"qty\": {\n            \"type\": \"number\"\n          },\n          \"unit_price\": {\n            \"type\": \"number\"\n          }\n        },\n        \"required\": [\n          \"product_id\",\n          \"name_ar\",\n          \"qty\",\n          \"unit_price\"\n        ]\n      }\n    },\n    \"reply_text_ar\": {\n      \"type\": \"string\"\n    }\n  },\n  \"required\": [\n    \"chat_id\",\n    \"order_id\",\n    \"order_status\",\n    \"approval_status\",\n    \"approval_reason\",\n    \"fulfillment_plan\",\n    \"total_estimate\",\n    \"parsed_items\",\n    \"reply_text_ar\"\n  ]\n}"
+      },
+      "id": "8a1f3426-2be3-49d0-b3f2-357817ba9461",
+      "name": "Structured Output Parser",
+      "type": "@n8n/n8n-nodes-langchain.outputParserStructured",
+      "typeVersion": 1.3,
+      "position": [
+        640,
+        160
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 4
+          },
+          "conditions": [
+            {
+              "id": "9a450b76-0880-49e6-8133-ae03bf8413d3",
+              "leftValue": "={{ $json.output.approval_status }}",
+              "rightValue": "Approved",
+              "operator": {
+                "type": "string",
+                "operation": "notEquals"
+              }
+            },
+            {
+              "id": "05027b14-089d-412a-b5ec-af276f7f32a6",
+              "leftValue": "={{ $json.output.approval_status }}",
+              "rightValue": "Not_Applicable",
+              "operator": {
+                "type": "string",
+                "operation": "notEquals"
+              }
+            },
+            {
+              "id": "79137f98-cca2-410f-8e6d-6e1b2a7d4e92",
+              "leftValue": "={{ $json.output.fulfillment_plan }}",
+              "rightValue": "Inquiry_Only",
+              "operator": {
+                "type": "string",
+                "operation": "notEquals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "a5fd22c3-ca77-4d4a-a92b-75e06c8a9433",
+      "name": "Needs Approval?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4,
+      "position": [
+        816,
+        -400
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "sendAndWait",
+        "chatId": "YOUR_ADMIN_CHAT_ID",
+        "message": "=⚠️ طلب يحتاج موافقة بشرية - إتقان الأيادي\nرقم الطلب: {{ $('AI Agent').item.json.output.order_id }}\nسبب المراجعة: {{ $('AI Agent').item.json.output.approval_reason }}\nالمبلغ التقديري: {{ $('AI Agent').item.json.output.total_estimate }} دينار\nخطة التنفيذ: {{ $('AI Agent').item.json.output.fulfillment_plan }}\n\nهل توافق على اعتماد هذا الطلب؟",
+        "responseType": "customForm",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "decision",
+              "fieldType": "dropdown",
+              "defaultValue": "Approve",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "Approve"
+                  },
+                  {
+                    "option": "Disapprove"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "71cff39a-9a3c-4f52-8acc-fa97b5415ff3",
+      "name": "Request Human Approval",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        1040,
+        -448
+      ],
+      "webhookId": "306adc96-be4d-437d-9234-0177d1b02554",
+      "credentials": {
+        "telegramApi": {
+          "id": "jDi6XSiQWZlzQyTf",
+          "name": "Telegram account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 4
+          },
+          "conditions": [
+            {
+              "id": "72d064c1-f949-45a0-b538-7d5130cfb8d1",
+              "leftValue": "={{ $json.data.decision }}",
+              "rightValue": "Approve",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "f8c40ffe-f202-4425-b21e-d11aeab457da",
+      "name": "Approved?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4,
+      "position": [
+        1264,
+        -448
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "1nRYwbi0enbEbUi7TEipaQF0P5W90lgXgC6KlTM80pYQ",
+          "mode": "list",
+          "cachedResultName": "Itqan_AlAydi_DB",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1nRYwbi0enbEbUi7TEipaQF0P5W90lgXgC6KlTM80pYQ/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1699476551,
+          "mode": "list",
+          "cachedResultName": "Orders_Ledger",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1nRYwbi0enbEbUi7TEipaQF0P5W90lgXgC6KlTM80pYQ/edit#gid=1699476551"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "order_id": "={{ $('AI Agent').item.json.output.order_id }}",
+            "timestamp": "={{ $now.toISO() }}",
+            "channel": "Telegram",
+            "sender_ref": "={{ $('AI Agent').item.json.output.chat_id }}",
+            "raw_message_ar": "={{ $('Telegram Trigger').item.json.message.text }}",
+            "parsed_items_json": "={{ JSON.stringify($('AI Agent').item.json.output.parsed_items) }}",
+            "total_estimate": "={{ $('AI Agent').item.json.output.total_estimate }}",
+            "fulfillment_plan": "={{ $('AI Agent').item.json.output.fulfillment_plan }}",
+            "approval_status": "Approved_By_Human",
+            "order_status": "Confirmed",
+            "batch_card_summary": "={{ $('AI Agent').item.json.output.approval_reason }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "order_id",
+              "displayName": "order_id",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "timestamp",
+              "displayName": "timestamp",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "channel",
+              "displayName": "channel",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "sender_ref",
+              "displayName": "sender_ref",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "raw_message_ar",
+              "displayName": "raw_message_ar",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "parsed_items_json",
+              "displayName": "parsed_items_json",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "total_estimate",
+              "displayName": "total_estimate",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "fulfillment_plan",
+              "displayName": "fulfillment_plan",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "approval_status",
+              "displayName": "approval_status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "order_status",
+              "displayName": "order_status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "batch_card_summary",
+              "displayName": "batch_card_summary",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "id": "0586c8a2-021b-44b7-93e3-b7de42648e25",
+      "name": "Log Approved Order",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        1488,
+        -704
+      ],
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "lEPKQpRfzBZViHky",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "chatId": "={{ $('AI Agent').item.json.output.chat_id }}",
+        "text": "=✅ تم اعتماد طلبك رقم {{ $('AI Agent').item.json.output.order_id }} من قِبل إدارة إتقان الأيادي! المبلغ التقديري: {{ $('AI Agent').item.json.output.total_estimate }} دينار. شكراً لتواصلك معنا، وسيتم تجهيز طلبك فوراً.",
+        "additionalFields": {}
+      },
+      "id": "39945136-00df-4690-a655-c2471a85c1bd",
+      "name": "Send Approval Confirmation",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        1728,
+        -672
+      ],
+      "webhookId": "c903d050-27ce-47b8-a4b1-f4188423eac4",
+      "credentials": {
+        "telegramApi": {
+          "id": "jDi6XSiQWZlzQyTf",
+          "name": "Telegram account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "chatId": "={{ $('AI Agent').item.json.output.chat_id }}",
+        "text": "=نعتذر منك، تعذّر اعتماد طلبك رقم {{ $('AI Agent').item.json.output.order_id }} بالكمية أو المواصفات المطلوبة حالياً. يسعدنا مساعدتك في تعديل الطلب أو اختيار بديل متوفر!",
+        "additionalFields": {}
+      },
+      "id": "a0b45eea-de1d-4a21-bfff-fe1c345a902c",
+      "name": "Send Rejection Apology",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        1568,
+        -512
+      ],
+      "webhookId": "9ac17260-3c12-474a-8b4c-02e3d9a72909",
+      "credentials": {
+        "telegramApi": {
+          "id": "jDi6XSiQWZlzQyTf",
+          "name": "Telegram account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 4
+          },
+          "conditions": [
+            {
+              "id": "8d17b417-f617-414f-83e6-aeb1b1452886",
+              "leftValue": "={{ $json.output.order_status }}",
+              "rightValue": "=Confirmed",
+              "operator": {
+                "type": "string",
+                "operation": "equals",
+                "name": "filter.operator.equals"
+              }
+            },
+            {
+              "id": "b94b5c95-950d-4474-9c39-7b4c5ef5e0fc",
+              "leftValue": "={{ $json.output.order_status }}",
+              "rightValue": "Pending",
+              "operator": {
+                "type": "string",
+                "operation": "equals",
+                "name": "filter.operator.equals"
+              }
+            }
+          ],
+          "combinator": "or"
+        },
+        "options": {}
+      },
+      "id": "d30fb9b3-b6ae-46b4-924b-4a992e895e06",
+      "name": "If",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4,
+      "position": [
+        1152,
+        -240
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "1nRYwbi0enbEbUi7TEipaQF0P5W90lgXgC6KlTM80pYQ",
+          "mode": "list",
+          "cachedResultName": "Itqan_AlAydi_DB",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1nRYwbi0enbEbUi7TEipaQF0P5W90lgXgC6KlTM80pYQ/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1699476551,
+          "mode": "list",
+          "cachedResultName": "Orders_Ledger",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1nRYwbi0enbEbUi7TEipaQF0P5W90lgXgC6KlTM80pYQ/edit#gid=1699476551"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "channel": "Telegram",
+            "raw_message_ar": "={{ $('Code in JavaScript').item.json.user_message }}",
+            "parsed_items_json": "={{ JSON.stringify($('AI Agent').item.json.output.parsed_items) }}",
+            "total_estimate": "={{ $('AI Agent').item.json.output.total_estimate }}",
+            "fulfillment_plan": "={{ $('AI Agent').item.json.output.fulfillment_plan }}",
+            "approval_status": "={{ $('AI Agent').item.json.output.approval_status }}",
+            "order_status": "={{ $('AI Agent').item.json.output.order_status }}",
+            "timestamp": "={{ $now.toISO() }}",
+            "sender_ref": "={{ $('AI Agent').item.json.output.chat_id }}",
+            "product_id": "={{ $('AI Agent').item.json.output.parsed_items[0].product_id }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "product_id",
+              "displayName": "product_id",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "timestamp",
+              "displayName": "timestamp",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "channel",
+              "displayName": "channel",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "sender_ref",
+              "displayName": "sender_ref",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "raw_message_ar",
+              "displayName": "raw_message_ar",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "parsed_items_json",
+              "displayName": "parsed_items_json",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "total_estimate",
+              "displayName": "total_estimate",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "fulfillment_plan",
+              "displayName": "fulfillment_plan",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "approval_status",
+              "displayName": "approval_status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "order_status",
+              "displayName": "order_status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "batch_card_summary",
+              "displayName": "batch_card_summary",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "id": "1a3a3c99-d5bd-40c5-a326-fd3e69833d39",
+      "name": "Log Auto-Confirmed Order",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        1440,
+        -368
+      ],
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "lEPKQpRfzBZViHky",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "chatId": "={{ $('AI Agent').item.json.output.chat_id }}",
+        "text": "={{ $('AI Agent').item.json.output.reply_text_ar }}",
+        "additionalFields": {}
+      },
+      "id": "1abd2207-a5e7-4642-a146-f2393b136fcf",
+      "name": "Send Customer Reply",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        1696,
+        -80
+      ],
+      "webhookId": "ae4a5ce8-34f5-403f-a4f4-0f46fe66e518",
+      "credentials": {
+        "telegramApi": {
+          "id": "jDi6XSiQWZlzQyTf",
+          "name": "Telegram account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Telegram Trigger": {
+      "main": [
+        [
+          {
+            "node": "Get row(s) in sheet",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get row(s) in sheet": {
+      "main": [
+        [
+          {
+            "node": "Get row(s) in sheet1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get row(s) in sheet1": {
+      "main": [
+        [
+          {
+            "node": "Get row(s) in sheet2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get row(s) in sheet2": {
+      "main": [
+        [
+          {
+            "node": "Get row(s) in sheet3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get row(s) in sheet3": {
+      "main": [
+        [
+          {
+            "node": "Code in JavaScript",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent": {
+      "main": [
+        [
+          {
+            "node": "Needs Approval?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Structured Output Parser": {
+      "ai_outputParser": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_outputParser",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Needs Approval?": {
+      "main": [
+        [
+          {
+            "node": "Request Human Approval",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "If",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Request Human Approval": {
+      "main": [
+        [
+          {
+            "node": "Approved?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Approved?": {
+      "main": [
+        [
+          {
+            "node": "Log Approved Order",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Send Rejection Apology",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Log Approved Order": {
+      "main": [
+        [
+          {
+            "node": "Send Approval Confirmation",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "If": {
+      "main": [
+        [
+          {
+            "node": "Log Auto-Confirmed Order",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Send Customer Reply",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Log Auto-Confirmed Order": {
+      "main": [
+        [
+          {
+            "node": "Send Customer Reply",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "7ba60d3b-57c6-405a-86a9-06c484ea1d9a",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "aaa6b6284388feb0d15603bd082e20e9296c3230ebb1ecd1a1c4899440b5b3a9"
+  },
+  "nodeGroups": [],
+  "id": "50L3k1hNwgeb9Q5e",
+  "tags": []
+}
